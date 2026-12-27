@@ -40,16 +40,21 @@ Made for and tested with BeamNG.drive 0.41 on Windows. If a game update changes 
 | D-pad down / up | Flaps down / up (Kittiwake: wing down / up) |
 | A | Scoop or drop water. Crop dusters: hold to spray |
 | X | Landing gear. Crop dusters: spray on / off |
+| B | Parking brake |
+| Y | Change camera |
+| D-pad left / right | Recover / reset the plane |
+| RB + D-pad down | Engine on / off |
 
 Hold a bumper for more:
 
 | Plane | Buttons |
 | --- | --- |
-| Mule | LB + A take, load or deliver a job · LB + X next offer · RB + X refuel and repair · RB + B cargo door · RB + Y cowl flaps |
-| Cicala, Turbina | LB + A take a field job or get paid · LB + X next offer · RB + X refill and repair · RB + A emergency dump |
-| Packhorse, Packhorse XL | LB + X ramp · RB + X strap or release the car |
-| Kittiwake | LB + X ramp · RB + X strap or release the car · RB + D-pad up slow to a hover · RB + D-pad down speed up to flight · RB + Y take-off rockets |
-| Planes with a water kit | RB + A take or hand over a fire call |
+| All except the Cicala | RB + D-pad up quick menu |
+| Mule | RB + A take, load or deliver a job · RB + X next offer · LB + X refuel and repair · LB + B cargo door · LB + Y cowl flaps |
+| Cicala, Turbina | RB + A take a field job or get paid · RB + X next offer · LB + X refill and repair · LB + A emergency dump |
+| Packhorse, Packhorse XL | RB + X ramp · LB + X strap or release the car |
+| Kittiwake | RB + X ramp · LB + X strap or release the car · LB + D-pad up slow to a hover · LB + D-pad down speed up to flight · LB + Y take-off rockets |
+| Planes with a water kit | LB + A take or hand over a fire call |
 
 All controls, keyboard included, can be changed in the game's options while you are in the plane.
 
