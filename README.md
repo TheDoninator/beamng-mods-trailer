@@ -44,6 +44,7 @@ Made for and tested with BeamNG.drive 0.41 on Windows. If a game update changes 
 | Y | Change camera |
 | D-pad left / right | Recover / reset the plane |
 | RB + D-pad down | Engine on / off |
+| LT let go, then pulled again while standing still | Back up (variable-pitch propellers, engine running, parking brake off) |
 
 Hold a bumper for more:
 
@@ -57,6 +58,16 @@ Hold a bumper for more:
 | Planes with a water kit | LB + A take or hand over a fire call |
 
 All controls, keyboard included, can be changed in the game's options while you are in the plane.
+
+## New on January 2, 2027
+
+- All planes spawn switched off, with the propellers still. Start the engine first (RB + D-pad down).
+- Engine starts take a realistic time, and planes with more than one engine start them one after the other.
+- Planes with variable-pitch propellers can back up, and all steer better on the ground and on the water.
+- Crew doors, steps and ladders; repaired textures on the Kittiwake.
+- Heat shimmer no longer stays behind when a plane is removed.
+
+To update, replace the old zips with the new ones.
 
 ![Mule](images/mule.jpg)
 ![Cicala](images/cicala.jpg)
